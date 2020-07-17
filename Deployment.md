@@ -5,6 +5,15 @@ Follow these instructions to deploy the functions to Azure Functions:
 * From Visual Studio publish the project to the Function App created before.
 
 The following application settings ared used:
-* COSMOS_DB_CONNECTION_STRING- Connection to access Cosmos DB
+* COSMOS_DB_CONNECTION_STRING - Connection to access Cosmos DB
 * COSMOS_DB_DATABASE - Cosmos DB database, e.g. "meetupplannerdb"
 * COSMOS_DB_CONTAINER - Cosmos DB collection, e.g. "myclub"
+
+To install the web frontend follow these instructions:
+* Use Visual Studio 2019 Version 16.0 or above 
+* Create a Azure Web App
+* From Visual Studio publish the project "MeetUpPlanner.Server" to the Web App created before.
+
+The following application settings has to be set in "Configuration":
+* MeetUpFunctionsConfig:FunctionAppName - The name of the Azure Functions app to be used. E.g. meetupplanner, the address will be meetupplanner.azurewebsites.net
+* MeetUpFunctionsConfig:ApiKey - The key to be used to access the functions.
