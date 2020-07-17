@@ -9,6 +9,8 @@ The following application settings ared used:
 * COSMOS_DB_DATABASE - Cosmos DB database, e.g. "meetupplannerdb"
 * COSMOS_DB_CONTAINER - Cosmos DB collection, e.g. "myclub"
 
+As storage layer a Cosmos DB database is needed. The smallest size (shared) for a club should be good enough. Important: Enable the "Time to Live" feature to "On(no default)" in the settings of the container used (see configuration above). 
+
 To install the web frontend follow these instructions:
 * Use Visual Studio 2019 Version 16.0 or above 
 * Create a Azure Web App
