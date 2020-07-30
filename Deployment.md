@@ -1,3 +1,4 @@
+### Backend Layer
 Follow these instructions to deploy the functions to Azure Functions:
 
 * Use Visual Studio 2019 Version 16.0 or above 
@@ -10,8 +11,10 @@ The following application settings ared used:
 * COSMOS_DB_CONTAINER - Cosmos DB collection, e.g. "myclub"
 * OpenApi__ApiKey - Host key of functions app. Needed for OpenApi and Swagger endpoints
 
+### Storage layer
 As storage layer a Cosmos DB database is needed. The smallest size (shared) for a club should be good enough. Important: Enable the "Time to Live" feature to "On(no default)" in the settings of the container used (see configuration above). This feature is needed for the automatic deletion of meetup and participant data after the configured time.
 
+### WebAssembly Frontend
 To install the web frontend follow these instructions:
 * Use Visual Studio 2019 Version 16.0 or above 
 * Create a Azure Web App
