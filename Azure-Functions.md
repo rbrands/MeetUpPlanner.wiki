@@ -15,3 +15,14 @@ The following functions are implemented (for further documentation see Swagger/O
 * WriteServerSettings: Writes an updated version of ServerSettings. Requires admin keyword as header x-meetup-keyword
 * WriteCalendarItem: Writes or updates ("Upsert") an CalendarItem. Requires user keyword as header x-meetup-keyword
 * GetCalendarItems: Gets a list of CalendarItems including "private" ones if corresponding keyword is given. Requires user keyword as header x-meetup-keyword.
+* AddCommentToCalendarItem: Add a comment to the referenced CalendarItem
+* AddParticipantToCalendarItem: Add a participant to the referenced CalendarItem, hence "CheckIn"
+* DeleteCalendarItem
+* ExportTrackingReport: Export a list of participants who shared a ride with the given user. Admin keyword as x-meetup-keyword required.
+* GetAllExtendedCalendarItems: A list of upcoming events including comments and participants. User keyword as x-meetup-keyword required.
+* GetCalendarItem: Returns the referenced CalendarItem. User keyword required as x-meetup-keyword.
+* GetExportLog: Returns a list of export activities. Admin keyword required as x-meetup-keyword
+* GetExtendedCalendarItem: Gets the referenced ExtendedCalendarItem including comments and participants. Admin keyword as x-meetup-keyword required.
+* RemoveCommentFromCalndarItem
+* RemoveParticipantFromCalendarItem
+
