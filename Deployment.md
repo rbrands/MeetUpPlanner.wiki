@@ -25,4 +25,5 @@ The following application settings has to be set in "Configuration":
 * MeetUpFunctionsConfig:FunctionAppName - The name of the Azure Functions app to be used. E.g. meetupplanner, the address will be meetupplanner.azurewebsites.net
 * MeetUpFunctionsConfig:ApiKey - The key to be used to access the functions.
 * MeetUpFunctionsConfig:InviteGuestKey - The special key (should be a GUID) that is used to register guests. The same key must be configured for Functions application.
+* Enable WebSockets for the Web App. This is used for real-time notifications by SignalR.
  
