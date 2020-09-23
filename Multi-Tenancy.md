@@ -1,3 +1,3 @@
 The application is multi-tenancy enabled, that means with one installation multiple clubs/user-groups can be served with their own settings, MeetUps and messages.
 A tenant configuration is mapped from the host name the application is called from, e.g. meetups.robert-brands.com could go to tenant meetups and demo.robert-brands.com could go to tenant "demo".
-The tenant configuration is configured in class TenantConfig in <a href="MeetUpPlanner/Client/TenantConfig.cs">TenantConfig.cs<a>
+The tenant configuration is configured in class TenantConfig in <a href="/MeetUpPlanner/Client/TenantConfig.cs">TenantConfig.cs<a>
