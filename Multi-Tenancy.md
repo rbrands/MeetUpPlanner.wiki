@@ -5,5 +5,4 @@ The configuration table provides the following settings that can be set for ever
 * LookFor: Host used to define the tenant.
 * Name: Name of the tenant as used in database.
 * ClubMemberShipAllowed: If true the contact data entry form will have a field "Club Member". If checked the user doesn't need to provide further contact details.
-* AdminForHostingRequired: If set to true only users who entered by using the Admin Keyword are allowed to create MeetUps.
 * GuestNameShown: If set to true the name of guests is shown like all other participants.
