@@ -30,4 +30,5 @@ The following application settings has to be set in "Configuration":
 
 ### Web-Push notifications
 The MeetUpPlanner is a PWA ("Progressive Web Application") and uses Web Push notifications (only possible on PC/Android, not yet iOS/Safari). See NotificationSubscriptionRepository.cs in MeetUpPlanner/MeetUpFunctions how this is implemented in the backend. To send notifications a private/public key is needed. This can be generated e.g. here: https://tools.reactpwa.com/vapid. Store the private key in environment as "NotificationKey" (see above). Change in your version the e-mail address used.
+The public key is also used in MeetUpPlanner/Client/wwwroot/pushNotifications.js.
  
