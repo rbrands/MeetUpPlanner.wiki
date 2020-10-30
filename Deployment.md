@@ -11,6 +11,7 @@ The following application settings ared used:
 * COSMOS_DB_CONTAINER - Cosmos DB collection, e.g. "myclub"
 * OpenApi__ApiKey - Host key of functions app. Needed for OpenApi and Swagger endpoints
 * InviteGuestKey - Key used for registration of guests, should be a GUID or something else complex. 
+* NotificationKey - Key generated to send Web-Push notifications (see below)
 
 ### Storage layer
 As storage layer a Cosmos DB database is needed. The smallest size (shared) for a club should be good enough. Important: Enable the "Time to Live" feature to "On(no default)" in the settings of the container used (see configuration above). This feature is needed for the automatic deletion of meetup and participant data after the configured time.
@@ -26,4 +27,7 @@ The following application settings has to be set in "Configuration":
 * MeetUpFunctionsConfig:ApiKey - The key to be used to access the functions.
 * MeetUpFunctionsConfig:InviteGuestKey - The special key (should be a GUID) that is used to register guests. The same key must be configured for Functions application.
 * Enable WebSockets for the Web App. This is used for real-time notifications by SignalR.
+
+### Web-Push notifications
+The MeetUpPlanner is a PWA ("Progressive Web Application") and uses Web Push notifications (only possible on PC/Android, not yet iOS/Safari). See NotificationSubscriptionRepository.cs in MeetUpPlanner/MeetUpFunctions how this is implemented in the backend. To send notifications a private/public key is needed. This can be generated e.g. here: https://tools.reactpwa.com/vapid. Store the private key in environment as "NotificationKey" (see above). Change in your version the e-mail address used.
  
